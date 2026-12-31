@@ -3,7 +3,31 @@ title:  "Outreach"
 author: "Eda Gjergo"
 image: /assets/images/blog/post-4.jpg
 date: 2021-09-03
+excerpt: "Non-fiction best-selling author, YouTube, in-person outreach in Chicago-area and Italian High Schools"
 ---
+### Research in the media
+
+**16 December 2026** — *Primary* published [Cosmic microwave background may not prove dark matter exists](https://theprimary.com/science/2026-12-16/cosmic-microwave-background-dark-matter-gravity).
+
+In [our 2026 paper](https://arxiv.org/abs/2609.10672), Pavel Kroupa, Nikolaos Samaras and I discuss two models without cold dark matter that fit the cosmic microwave background (CMB) power spectra measured by *Planck*. The article also revisits my 2025 work with Pavel on dust emission from young elliptical galaxies.
+
+#### What sets the masses of newborn stars?
+
+Zhiyu Zhang, Pavel Kroupa and I [applied the principle of maximum entropy](https://arxiv.org/abs/2601.20998) to the fragmentation of a gas cloud. We recovered the distribution of stellar masses at birth predicted by optimal sampling of the initial mass function (IMF).
+
+- **24 April 2026** — [Cosmic Order Inside Star Clusters](https://www.uni-bonn.de/en/news/cosmic-order-inside-star-clusters) (University of Bonn press release, also on [Phys.org](https://phys.org/news/2026-04-cosmic-star-clusters.html))
+- **4 February 2026** — [Star Formation Newsletter #397](https://starformationnews.org/newsletters/2026/397#:~:text=The%20Initial%20Mass%20Function%20as%20the%20Equilibrium%20State%20of%20a%20Variational%20Process) (abstract listing)
+
+#### How much of the microwave sky comes from young galaxies?
+
+In [our study of massive elliptical galaxies](https://arxiv.org/abs/2505.04687), Pavel Kroupa and I estimated that dust emission during their formation could account for at least 1.4% of the observed CMB energy density.
+
+- **4 July 2025** — [Ask Ethan: Could the CMB arise from galaxies, not the Big Bang?](https://bigthink.com/starts-with-a-bang/cmb-from-galaxies-not-big-bang/) (commentary by Ethan Siegel, *Big Think*)
+- **28 May 2025** — [The Big Bang’s Glowing ‘Echo’ May Be Something Else Entirely](https://www.sciencealert.com/the-big-bangs-glowing-echo-may-be-something-else-entirely) (David Nield, *ScienceAlert*)
+- **13 May 2025** — [Cosmic Afterglow Revelation May ‘Rewrite the History of the Universe’](https://www.newsweek.com/space-astrophysics-cosmic-afterglow-galaxies-big-bang-2070884) (Rachael O’Connor, *Newsweek*)
+- **12 May 2025** — [Our View of the Early Universe Is Obscured By Galaxy Formation](https://www.universetoday.com/articles/our-view-of-the-early-universe-is-obscured-by-galaxy-formation) (Evan Gough, *Universe Today*)
+- **9 May 2025** — [Early galaxies contribute to the “afterglow” of the universe](https://www.uni-bonn.de/en/news/087-2025) (University of Bonn press release, also on [Phys.org](https://phys.org/news/2025-05-early-galaxies-contribute-afterglow-universe.html))
+
 ### Non-fiction best-selling author, YouTube, in-person outreach in Chicago-area and Italian High Schools
 <!--&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;-->
 
