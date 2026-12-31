@@ -76,7 +76,7 @@ title: Publications
 
 <div class="header">
 <p><strong>Assistant Professor, Beihang University, Beijing, China</strong></p>
-<p>Last updated: 13 November 2026. Affiliations listed with papers refer to the time of publication.</p>
+<p>Last updated: 31 December 2026. Affiliations listed with papers refer to the time of publication.</p>
 <p>For an up-to-date list of publications, please visit <a target="_blank" href="https://scixplorer.org/search?p=1&amp;q=gjergo&amp;sort=date+desc&amp;d=astrophysics">my SciX search results</a> or <a target="_blank" href="https://scholar.google.com/citations?user=RjG_6VkAAAAJ">my Google Scholar Profile</a></p>
 <p>
 <a
@@ -248,6 +248,9 @@ Nanjing, China
       &#9881; Helmholtz-Institut für Strahlen und Kernphysik, Universität Bonn, Germany
       &#9881; Charles University in Prague, Czech Republic
       </p>
+      <p>
+      <a target="_blank" rel="noopener noreferrer" href="https://www.uni-bonn.de/en/news/cosmic-order-inside-star-clusters">Cosmic Order Inside Star Clusters</a> (University of Bonn press release, 24 April 2026)
+      </p>
     </div>
     <div class="card">
       <h5>19. Massive Star Formation at Supersolar Metallicities: Constraints on the Initial Mass Function</h5>
@@ -308,6 +311,9 @@ Nanjing, China
       &#9881; Astronomical Institute, Faculty of Mathematics and Physics, Charles University, Praha, Czech Republic
       &#9881; Helmholtz-Institut für Strahlen- und Kernphysik, Universität Bonn, Bonn, Germany
       &#9881; School of Astronomy and Space Science, Nanjing University, Nanjing, China
+      </p>
+      <p>
+      <a target="_blank" rel="noopener noreferrer" href="https://www.uni-bonn.de/en/news/087-2025">Early galaxies contribute to the “afterglow” of the universe</a> (University of Bonn press release, 9 May 2025)
       </p>
     </div>
     <div class="card">
